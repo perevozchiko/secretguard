@@ -141,7 +141,7 @@ with yourself about what a hook can and cannot do:
 - If the hook times out, Claude Code lets the call through. Recent Claude Code
   versions support `"onFailure": "block"` on a hook entry if you want timeouts to block.
 - Only Claude Code is supported for now. Cursor, Codex CLI and Gemini CLI adapters are planned.
-- Tested on Linux. macOS support is written and set up in CI (`.github/workflows/ci.yml`), but has not run on a Mac yet.
+- Built and tested on Linux and macOS in CI (GitHub Actions). It has not been tried by hand on a Mac yet.
 
 For hard isolation, run the agent in a container or VM that never sees your
 secrets, and use secretguard inside it as a second layer.
